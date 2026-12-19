@@ -26,9 +26,3 @@ The website needs NO server: routing and search run in the browser, from one sma
 - The 2D / 3D switch is above the map. 3D shows the floor plan lying flat with extruded walls, and the route on top.
 - The walls are read straight from `floor1.svg` / `floor2.svg` / `floor3.svg` (the `walls` groups), so there is no extra file to maintain.
 - `frontend/src/plan3d.js` (reads the walls) and `frontend/src/view3d.js` (Three.js viewer). Three.js is only downloaded when someone taps 3D.
-
-## Everyday commands
-Change a room, door or name:  edit seed_floor.py / seed_floor2.py / seed_floor3.py, then   python build_data.py
-Run the website on your PC:   in `frontend`:  npm install   then   npm run dev
-Make QR posters:              python make_qr.py --base https://your-domain.com
-
