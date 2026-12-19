@@ -1,28 +1,29 @@
-# Campus room finder
+# Campus Room Finder (`campus-nav`)
 
-The website needs NO server: routing and search run in the browser, from one small data file.
+Indoor room-finding and QR-poster navigation system for **UTeM Factory 1, Factory 2, and Factory 3**, built to make multi-building routing easier for students and visitors.
 
-## Buildings
-- Factory 1, Factory 2 and Factory 3 are in. Each has its own floor plan, corridors, rooms, doors and QR points.
-- Routes work inside one building. Asking for a room in the other building shows where it is and offers
-  start points there (a cross-building route needs to know how the buildings connect).
+## Why It Matters
+In a campus survey of **334 respondents**, **83.5%** reported navigation difficulties and **70.7%** expressed high interest in a dedicated room-finder tool.
 
-## Folders and files
-- `frontend/`          
-  - `public/graph.json`   all data for all buildings. Made by build_data.py.
-  - `public/floor1.svg`, `floor2.svg`, `floor3.svg`   the vector floor plans
-  - `src/routing.js`      routing + room search
-  - `functions/api/`      Cloudflare functions: save feedback, count usage, show statistics
-  - `d1/schema.sql`       the two database tables (feedback and events)
-- `seed_floor.py`       Factory 1: rooms, doors, corridors, QR points
-- `seed_floor2.py`, `seed_floor3.py`   Factory 2 and Factory 3: the same, for the other buildings
-- `graph_builder.py`    shared code that turns corridors + rooms + doors into the walking graph
-- `build_data.py`       combines all buildings into graph.json 
-- `make_qr.py`          makes the QR posters for every building
-- `door_symbols_f2.json`, `door_symbols_f3.json`   door symbols found on the plans (used to snap doors)
-- `overlay_check_factory2.png`, `overlay_check_factory3.png`   the graph drawn on each plan
+## Tech Stack
+- **Frontend**: React, Vite, TypeScript, Three.js, `routing.js`
+- **Data & Routing Pipeline**: Python (`build_data.py`, `graph_builder.py`, `apply_pintu.py`, `make_qr.py`, `seed_floor.py`, `seed_floor2.py`, `seed_floor3.py`)
+- **Edge / Deployment**: Cloudflare Pages / D1 setup (`functions/`, `d1/`)
 
-## 3D view
-- The 2D / 3D switch is above the map. 3D shows the floor plan lying flat with extruded walls, and the route on top.
-- The walls are read straight from `floor1.svg` / `floor2.svg` / `floor3.svg` (the `walls` groups), so there is no extra file to maintain.
-- `frontend/src/plan3d.js` (reads the walls) and `frontend/src/view3d.js` (Three.js viewer). Three.js is only downloaded when someone taps 3D.
+## Project Structure
+```text
+campus-nav/
+├── frontend/
+│   ├── d1/
+│   ├── functions/
+│   ├── public/
+│   └── src/
+├── apply_pintu.py
+├── build_data.py
+├── graph_builder.py
+├── make_qr.py
+├── routing.js
+├── seed_floor.py
+├── seed_floor2.py
+├── seed_floor3.py
+└── README.md
