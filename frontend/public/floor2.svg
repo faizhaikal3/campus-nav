@@ -1,0 +1,446 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1242 602" width="1242" height="602" xmlns:c2pa="http://c2pa.org/manifest">
+  <title>Factory 2 floor plan (vector)</title>
+  <rect width="1242" height="602" fill="#fff"/>
+<g id="walls" fill="#000000">
+    <rect x="97" y="456" width="73.01" height="2"/>
+    <rect x="31.2" y="29" width="1197.7" height="4"/>
+    <rect x="184" y="30" width="10" height="2"/>
+    <rect x="675" y="31" width="2" height="5"/>
+    <rect x="997" y="31" width="2" height="6"/>
+    <rect x="169" y="31" width="2" height="5.35"/>
+    <rect x="647" y="31" width="2" height="22"/>
+    <rect x="562" y="31" width="2" height="23"/>
+    <rect x="537.53" y="52" width="26.27" height="2"/>
+    <rect x="584.5" y="53" width="91.46" height="2"/>
+    <rect x="230" y="31" width="2" height="33"/>
+    <rect x="230.1" y="64" width="308.9" height="2"/>
+    <rect x="813" y="30" width="2" height="56.9"/>
+    <rect x="445" y="32" width="2" height="34"/>
+    <rect x="399" y="33" width="2" height="33"/>
+    <rect x="491" y="33" width="2" height="33"/>
+    <rect x="860" y="31.58" width="2" height="34.42"/>
+    <rect x="537" y="32.2" width="2" height="33.8"/>
+    <rect x="721" y="32.3" width="2" height="34.7"/>
+    <rect x="813" y="66" width="49" height="2"/>
+    <rect x="675.55" y="66" width="93.75" height="2"/>
+    <rect x="795.3" y="86.3" width="19.8" height="2"/>
+    <rect x="1226" y="56" width="3" height="15"/>
+    <rect x="1227" y="71" width="2" height="28"/>
+    <rect x="192.2" y="98" width="369.8" height="2"/>
+    <rect x="997" y="99" width="94" height="2"/>
+    <rect x="1105" y="99" width="124" height="2"/>
+    <rect x="1227" y="101" width="2" height="11"/>
+    <rect x="875.5" y="116" width="94.4" height="2"/>
+    <rect x="1227" y="114" width="2" height="9"/>
+    <rect x="560" y="99" width="2" height="115.8"/>
+    <rect x="1227" y="124" width="2" height="6"/>
+    <rect x="169" y="28.9" width="2" height="176.83"/>
+    <rect x="1227" y="132" width="2" height="33"/>
+    <rect x="1105" y="165" width="123.24" height="2"/>
+    <rect x="997" y="174" width="94" height="2"/>
+    <rect x="1227" y="170" width="2" height="14"/>
+    <rect x="584.7" y="184" width="91.02" height="2"/>
+    <rect x="795" y="203" width="176" height="2"/>
+    <rect x="1227" y="197" width="2" height="9"/>
+    <rect x="33.7" y="205" width="137.3" height="2"/>
+    <rect x="1227" y="207" width="2" height="4"/>
+    <rect x="192" y="98.2" width="2" height="116.82"/>
+    <rect x="468" y="99" width="2" height="114"/>
+    <rect x="192.2" y="213" width="369.7" height="2"/>
+    <rect x="330" y="98.38" width="2" height="116.62"/>
+    <rect x="401" y="99" width="2" height="116"/>
+    <rect x="259" y="98.33" width="2" height="116.67"/>
+    <rect x="1105" y="215" width="122.3" height="2"/>
+    <rect x="31" y="228" width="140" height="2"/>
+    <rect x="192" y="236" width="369.9" height="2"/>
+    <rect x="795" y="241" width="81" height="2"/>
+    <rect x="585.3" y="244" width="90.43" height="2"/>
+    <rect x="1168" y="216" width="2" height="58"/>
+    <rect x="31" y="258" width="2" height="5"/>
+    <rect x="997" y="266" width="94" height="2"/>
+    <rect x="676" y="273" width="92.6" height="2"/>
+    <rect x="31" y="277" width="2" height="4"/>
+    <rect x="169" y="227.9" width="2" height="292.9"/>
+    <rect x="1225" y="30" width="4" height="491.55"/>
+    <rect x="376" y="236" width="2" height="115.5"/>
+    <rect x="1168" y="271" width="2" height="49.3"/>
+    <rect x="469.4" y="293" width="91.36" height="2"/>
+    <rect x="1089" y="30.6" width="2" height="491.1"/>
+    <rect x="31.2" y="303" width="23.8" height="2"/>
+    <rect x="56" y="303" width="114.9" height="2"/>
+    <rect x="584.33" y="303" width="91.67" height="2"/>
+    <rect x="31" y="304" width="2" height="4"/>
+    <rect x="875.22" y="306" width="96" height="2"/>
+    <rect x="1105.1" y="309" width="64.9" height="2"/>
+    <rect x="742" y="275" width="2" height="42"/>
+    <rect x="1105" y="32" width="2" height="278.7"/>
+    <rect x="1227" y="304" width="2" height="15"/>
+    <rect x="675" y="317" width="93.7" height="2"/>
+    <rect x="1105" y="319" width="124" height="2"/>
+    <rect x="1227" y="321" width="2" height="9"/>
+    <rect x="997" y="335" width="94" height="2"/>
+    <rect x="192" y="236.01" width="2" height="117.19"/>
+    <rect x="468" y="236.6" width="2" height="114.4"/>
+    <rect x="560" y="236.54" width="2" height="114.46"/>
+    <rect x="192" y="351" width="370" height="2"/>
+    <rect x="584.66" y="358" width="90.93" height="2"/>
+    <rect x="31.14" y="370" width="138.82" height="2"/>
+    <rect x="192" y="374.2" width="2" height="115.9"/>
+    <rect x="192.6" y="374" width="369.2" height="2"/>
+    <rect x="1105" y="319.2" width="2" height="202.8"/>
+    <rect x="1105" y="387" width="124" height="2"/>
+    <rect x="54" y="229" width="2" height="142"/>
+    <rect x="875.2" y="396" width="95.3" height="2"/>
+    <rect x="357" y="398" width="10.97" height="2"/>
+    <rect x="357" y="399" width="2" height="18.7"/>
+    <rect x="584.8" y="410" width="91.11" height="2"/>
+    <rect x="377" y="375" width="2" height="114.6"/>
+    <rect x="363" y="397.97" width="2" height="19.03"/>
+    <rect x="366" y="398.1" width="2" height="18.9"/>
+    <rect x="349" y="417" width="29" height="2"/>
+    <rect x="997" y="428" width="94" height="2"/>
+    <rect x="1105" y="437" width="123.4" height="2"/>
+    <rect x="349" y="418" width="2" height="31.4"/>
+    <rect x="349" y="448" width="29" height="2"/>
+    <rect x="675" y="449" width="93.7" height="2"/>
+    <rect x="795" y="449" width="81" height="2"/>
+    <rect x="366" y="450" width="2" height="18.4"/>
+    <rect x="358" y="450" width="2" height="19"/>
+    <rect x="363" y="450" width="2" height="17"/>
+    <rect x="358.1" y="467" width="9.9" height="2"/>
+    <rect x="31" y="459" width="2" height="12"/>
+    <rect x="560" y="375" width="2" height="207.7"/>
+    <rect x="192.5" y="489" width="370.3" height="2"/>
+    <rect x="455" y="375" width="2" height="116"/>
+    <rect x="997" y="30.6" width="2" height="490.4"/>
+    <rect x="715" y="449.8" width="2" height="70.78"/>
+    <rect x="97" y="457" width="2" height="62.65"/>
+    <rect x="377" y="489.07" width="2" height="30.93"/>
+    <rect x="31" y="519" width="139.8" height="2"/>
+    <rect x="215" y="520" width="164" height="2"/>
+    <rect x="585.14" y="519" width="131.86" height="2"/>
+    <rect x="997" y="520" width="93.8" height="2"/>
+    <rect x="1105" y="520" width="124.1" height="2"/>
+    <rect x="795" y="86.2" width="2" height="497.5"/>
+    <rect x="969" y="30.6" width="2" height="550.4"/>
+    <rect x="34.22" y="542" width="136.63" height="2"/>
+    <rect x="344" y="547" width="101.9" height="2"/>
+    <rect x="998" y="543" width="25" height="2"/>
+    <rect x="1043" y="543" width="185" height="2"/>
+    <rect x="1082" y="544" width="2" height="11"/>
+    <rect x="1121" y="543" width="2" height="12"/>
+    <rect x="1225" y="543" width="2" height="13"/>
+    <rect x="1098" y="555" width="25" height="2"/>
+    <rect x="1082" y="555" width="9" height="2"/>
+    <rect x="58" y="542.65" width="2" height="16.35"/>
+    <rect x="1199" y="545" width="2" height="13.9"/>
+    <rect x="48" y="557" width="11" height="2"/>
+    <rect x="1199" y="558" width="11" height="2"/>
+    <rect x="997" y="543" width="2" height="39.8"/>
+    <rect x="1021" y="543.2" width="2" height="20.9"/>
+    <rect x="997" y="562" width="25" height="2"/>
+    <rect x="445" y="490" width="2" height="92.6"/>
+    <rect x="464" y="491" width="2" height="92"/>
+    <rect x="1225" y="543.1" width="4" height="38.9"/>
+    <rect x="123" y="544" width="2" height="37.7"/>
+    <rect x="1135" y="543.4" width="2" height="39"/>
+    <rect x="48" y="557" width="2" height="10"/>
+    <rect x="1208" y="560" width="2" height="7"/>
+    <rect x="31" y="567" width="94" height="2"/>
+    <rect x="1135" y="567" width="91" height="2"/>
+    <rect x="40" y="568" width="2" height="14"/>
+    <rect x="49" y="568" width="2" height="13.3"/>
+    <rect x="59" y="568" width="2" height="13.5"/>
+    <rect x="68" y="568" width="2" height="14.4"/>
+    <rect x="77" y="568" width="2" height="13"/>
+    <rect x="86" y="568" width="2" height="14.7"/>
+    <rect x="95" y="568" width="2" height="15.4"/>
+    <rect x="105" y="568" width="2" height="12.9"/>
+    <rect x="1153" y="568" width="2" height="14.4"/>
+    <rect x="1163" y="568" width="2" height="15.9"/>
+    <rect x="1172" y="568" width="2" height="13.7"/>
+    <rect x="1181" y="568" width="2" height="15.3"/>
+    <rect x="1190" y="568" width="2" height="14"/>
+    <rect x="1200" y="568" width="2" height="14.3"/>
+    <rect x="1208" y="568" width="2" height="14.9"/>
+    <rect x="1216" y="568" width="2" height="14"/>
+    <rect x="215" y="490.11" width="2" height="91.79"/>
+    <rect x="675" y="29.7" width="2" height="550.3"/>
+    <rect x="1043" y="544" width="2" height="36.9"/>
+    <rect x="169" y="542.1" width="2" height="39.8"/>
+    <rect x="31" y="29.6" width="4" height="551.4"/>
+    <rect x="767" y="31.8" width="2" height="548.2"/>
+    <rect x="244" y="520.71" width="2" height="59.29"/>
+    <rect x="344" y="520.2" width="2" height="28.7"/>
+    <rect x="377" y="547" width="2" height="33"/>
+    <rect x="875" y="31" width="2" height="550"/>
+    <rect x="1098" y="543.3" width="2" height="36.7"/>
+    <rect x="1089" y="557" width="2" height="23"/>
+    <rect x="584.1" y="30.83" width="2" height="550.77"/>
+    <rect x="114" y="568" width="2" height="12"/>
+    <rect x="1144" y="568" width="2" height="12"/>
+    <rect x="192.8" y="580" width="253.1" height="4"/>
+    <rect x="584.1" y="580" width="184.9" height="4"/>
+    <rect x="1023.1" y="580" width="205.9" height="4"/>
+    <rect x="30.9" y="580" width="140.2" height="4"/>
+    <rect x="464" y="580" width="98" height="4"/>
+    <rect x="795.4" y="580" width="209.6" height="4"/>
+  </g>
+<g id="labels" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif">
+
+  <!-- Red (#E60000) -->
+  <g id="labels-red" fill="#E60000" font-weight="700">
+    <text x="57" y="108.7" font-size="11.7" textLength="100" lengthAdjust="spacingAndGlyphs">MAKMAL TEKNOLOGI</text>
+    <text x="57" y="123.7" font-size="11.7" textLength="72" lengthAdjust="spacingAndGlyphs">PENCANTUMAN</text>
+    <text x="682" y="159.9" font-size="11.7" textLength="45" lengthAdjust="spacingAndGlyphs">MAKMAL</text>
+    <text x="682" y="174.9" font-size="11.7" textLength="65" lengthAdjust="spacingAndGlyphs">MENGGEGAS &amp;</text>
+    <text x="682" y="189.9" font-size="11.7" textLength="80" lengthAdjust="spacingAndGlyphs">FABRIKASI LOGAM</text>
+    <text x="685" y="293.55" font-size="8.5" textLength="48" lengthAdjust="spacingAndGlyphs">BILIK KULIAH</text>
+    <text x="685" y="303.55" font-size="8.5" textLength="20" lengthAdjust="spacingAndGlyphs">SCL 3</text>
+    <text x="683" y="540.85" font-size="8.5" textLength="45" lengthAdjust="spacingAndGlyphs">PEMBUATAN</text>
+    <text x="683" y="551.25" font-size="8.5" textLength="44" lengthAdjust="spacingAndGlyphs">TERPANTAS</text>
+    <text x="683" y="561.75" font-size="8.5" textLength="82" lengthAdjust="spacingAndGlyphs">&amp; PEMBUATAN LOGAM</text>
+    <text x="812" y="223.52" font-size="8.5" textLength="47" lengthAdjust="spacingAndGlyphs">BILIK KULIAH</text>
+    <text x="812" y="233.52" font-size="8.5" textLength="19" lengthAdjust="spacingAndGlyphs">SCL 1</text>
+    <text x="810" y="499.52" font-size="11.7" textLength="55" lengthAdjust="spacingAndGlyphs">STOR BAHAN</text>
+    <text x="810" y="511.52" font-size="11.7" textLength="55" lengthAdjust="spacingAndGlyphs">GUNA HABIS</text>
+    <text x="685" y="372.59" font-size="11.7" textLength="45" lengthAdjust="spacingAndGlyphs">MAKMAL</text>
+    <text x="685" y="387.59" font-size="11.7" textLength="73" lengthAdjust="spacingAndGlyphs">REKABENTUK</text>
+    <text x="685" y="402.59" font-size="11.7" textLength="47" lengthAdjust="spacingAndGlyphs">PRODUK</text>
+    <text x="682" y="477.59" font-size="8.5" textLength="20" lengthAdjust="spacingAndGlyphs">BILIK</text>
+    <text x="682" y="487.59" font-size="8.5" textLength="28" lengthAdjust="spacingAndGlyphs">KULIAH</text>
+    <text x="682" y="497.59" font-size="8.5" textLength="21" lengthAdjust="spacingAndGlyphs">SCL 2</text>
+    <text x="812" y="120.59" font-size="8.5" textLength="44" lengthAdjust="spacingAndGlyphs">MAKMAL</text>
+    <text x="812" y="132.59" font-size="8.5" textLength="50" lengthAdjust="spacingAndGlyphs">WATERJET</text>
+    <text x="812" y="144.59" font-size="8.5" textLength="45" lengthAdjust="spacingAndGlyphs">CUTTING</text>
+    <text x="812" y="327.63" font-size="8.5" textLength="45" lengthAdjust="spacingAndGlyphs">MAKMAL</text>
+    <text x="812" y="339.63" font-size="8.5" textLength="55" lengthAdjust="spacingAndGlyphs">TEKNOLOGI</text>
+    <text x="812" y="351.63" font-size="8.5" textLength="55" lengthAdjust="spacingAndGlyphs">PEMESINAN</text>
+    <text x="814" y="363.63" font-size="8.5" textLength="5" lengthAdjust="spacingAndGlyphs">1</text>
+  </g>
+
+  <!-- Amber / Gold (#af7800ff) -->
+  <g id="labels-amber" fill="#af7800ff" font-size="11.7" font-weight="700">
+    <text x="63" y="264.47" textLength="100" lengthAdjust="spacingAndGlyphs">MAKMAL TEKNOLOGI</text>
+    <text x="67" y="279.47" textLength="85" lengthAdjust="spacingAndGlyphs">SISTEM PEMACU</text>
+    <text x="62" y="336.66" textLength="100" lengthAdjust="spacingAndGlyphs">MAKMAL TEKNOLOGI</text>
+    <text x="62" y="351.66" textLength="100" lengthAdjust="spacingAndGlyphs">TENAGA DIPERBAHARUI</text>
+    <text x="47" y="418.62" textLength="110" lengthAdjust="spacingAndGlyphs">MAKMAL TEKNOLOGI</text>
+    <text x="47" y="433.62" textLength="100" lengthAdjust="spacingAndGlyphs">PAPAN PESUISAN</text>
+    <text x="259" y="45.98" textLength="97" lengthAdjust="spacingAndGlyphs">MAKMAL TEKNOLOGI</text>
+    <text x="267.6" y="59.78" textLength="77" lengthAdjust="spacingAndGlyphs">GENERATOR SET</text>
+    <text x="196" y="162.1" textLength="45" lengthAdjust="spacingAndGlyphs">MAKMAL</text>
+    <text x="196" y="177.1" textLength="60" lengthAdjust="spacingAndGlyphs">TEKNOLOGI</text>
+    <text x="196" y="192.1" textLength="50" lengthAdjust="spacingAndGlyphs">ELEKTRIK</text>
+    <text x="263" y="162.19" textLength="45" lengthAdjust="spacingAndGlyphs">MAKMAL</text>
+    <text x="263" y="177.19" textLength="66" lengthAdjust="spacingAndGlyphs">INSTRUMENTASI</text>
+    <text x="485" y="162.18" textLength="45" lengthAdjust="spacingAndGlyphs">MAKMAL</text>
+    <text x="485" y="177.18" textLength="35" lengthAdjust="spacingAndGlyphs">MESIN</text>
+    <text x="485" y="192.18" textLength="50" lengthAdjust="spacingAndGlyphs">ELEKTRIK</text>
+    <text x="226" y="299.12" textLength="100" lengthAdjust="spacingAndGlyphs">BENGKEL ELEKTRIK 1</text>
+    <text x="477" y="265.09" textLength="70" lengthAdjust="spacingAndGlyphs">MAKMAL SISTEM</text>
+    <text x="477" y="280.09" textLength="51" lengthAdjust="spacingAndGlyphs">KAWALAN 2</text>
+    <text x="477" y="318.15" textLength="70" lengthAdjust="spacingAndGlyphs">MAKMAL SISTEM</text>
+    <text x="477" y="333.15" textLength="50" lengthAdjust="spacingAndGlyphs">KAWALAN 1</text>
+    <text x="230" y="425.18" textLength="95" lengthAdjust="spacingAndGlyphs">BENGKEL KAWALAN,</text>
+    <text x="230" y="440.18" textLength="98" lengthAdjust="spacingAndGlyphs">INSTRUMENTASI DAN</text>
+    <text x="230" y="455.18" textLength="60" lengthAdjust="spacingAndGlyphs">MEKATRONIK</text>
+    <text x="597" y="116.09" textLength="45" lengthAdjust="spacingAndGlyphs">MAKMAL</text>
+    <text x="597" y="131.09" textLength="60" lengthAdjust="spacingAndGlyphs">ELEKTRIK &amp;</text>
+    <text x="597" y="147.09" textLength="67" lengthAdjust="spacingAndGlyphs">ELEKTRONIK 1</text>
+    <text x="597" y="204.16" textLength="45" lengthAdjust="spacingAndGlyphs">MAKMAL</text>
+    <text x="597" y="219.16" textLength="60" lengthAdjust="spacingAndGlyphs">ELEKTRIK &amp;</text>
+    <text x="597" y="234.16" textLength="67" lengthAdjust="spacingAndGlyphs">ELEKTRONIK 2</text>
+    <text x="881" y="73.61" textLength="84" lengthAdjust="spacingAndGlyphs">MAKMAL TEKNOLOGI</text>
+    <text x="881" y="86.61" textLength="30" lengthAdjust="spacingAndGlyphs">SOLAR</text>
+    <text x="922.5" y="468" text-anchor="middle" textLength="40" lengthAdjust="spacingAndGlyphs">MAKMAL</text>
+    <text x="922.5" y="481" text-anchor="middle" textLength="50" lengthAdjust="spacingAndGlyphs">TEKNOLOGI</text>
+    <text x="922.5" y="494" text-anchor="middle" textLength="70" lengthAdjust="spacingAndGlyphs">PERKHIDMATAN</text>
+    <text x="922.5" y="508" text-anchor="middle" textLength="88" lengthAdjust="spacingAndGlyphs">PENYELENGGARAAN</text>
+    <text x="922.5" y="522" text-anchor="middle" textLength="50" lengthAdjust="spacingAndGlyphs">BANGUNAN</text>
+  </g>
+
+  <!-- Blue (#000baaff) -->
+  <g id="labels-blue" fill="#000baaff" font-weight="700">
+    <text x="103" y="470.55" font-size="11.7" textLength="45" lengthAdjust="spacingAndGlyphs">MAKMAL</text>
+    <text x="103" y="483.55" font-size="11.7" textLength="30" lengthAdjust="spacingAndGlyphs">ASAS</text>
+    <text x="103" y="498.55" font-size="11.7" textLength="59" lengthAdjust="spacingAndGlyphs">TEKNOLOGI</text>
+    <text x="103" y="513.55" font-size="11.7" textLength="63" lengthAdjust="spacingAndGlyphs">ELEKTRONIK</text>
+    <text x="334" y="162.16" font-size="11.7" textLength="45" lengthAdjust="spacingAndGlyphs">MAKMAL</text>
+    <text x="334" y="175.16" font-size="11.7" textLength="60" lengthAdjust="spacingAndGlyphs">ELEKTRONIK</text>
+    <text x="334" y="189.16" font-size="11.7" textLength="65" lengthAdjust="spacingAndGlyphs">PERHUBUNGAN</text>
+    <text x="406" y="161.17" font-size="11.7" textLength="45" lengthAdjust="spacingAndGlyphs">MAKMAL</text>
+    <text x="406" y="176.17" font-size="11.7" textLength="60" lengthAdjust="spacingAndGlyphs">ELEKTRONIK</text>
+    <text x="406" y="191.17" font-size="11.7" textLength="50" lengthAdjust="spacingAndGlyphs">INDUSTRI</text>
+    <text x="388" y="293.15" font-size="11.7" textLength="72" lengthAdjust="spacingAndGlyphs">MAKMAL SISTEM</text>
+    <text x="388" y="308.15" font-size="11.7" textLength="55" lengthAdjust="spacingAndGlyphs">RANGKAIAN</text>
+    <text x="382" y="428.16" font-size="11.7" textLength="33" lengthAdjust="spacingAndGlyphs">MAKMAL</text>
+    <text x="382" y="443.16" font-size="11.7" textLength="70" lengthAdjust="spacingAndGlyphs">KOMUNIKASI DATA</text>
+    <text x="382" y="458.16" font-size="11.7" textLength="52" lengthAdjust="spacingAndGlyphs">&amp; RANGKAIAN</text>
+    <text x="465" y="428.17" font-size="11.7" textLength="85" lengthAdjust="spacingAndGlyphs">MAKMAL KAWALAN</text>
+    <text x="465" y="443.17" font-size="11.7" textLength="40" lengthAdjust="spacingAndGlyphs">INDUSTRI</text>
+    <text x="467" y="536.19" font-size="11.7" textLength="90" lengthAdjust="spacingAndGlyphs">MAKMAL KOMUNIKASI</text>
+    <text x="467" y="551.19" font-size="11.7" textLength="62" lengthAdjust="spacingAndGlyphs">TANPA WAYAR</text>
+    <text x="263" y="546.17" font-size="11.7" textLength="70" lengthAdjust="spacingAndGlyphs">BILIK PENOLONG</text>
+    <text x="264" y="561.17" font-size="11.7" textLength="60" lengthAdjust="spacingAndGlyphs">JURUTERA FTK</text>
+    <text x="366" y="533.17" font-size="11.7" textLength="75" lengthAdjust="spacingAndGlyphs">MAKMAL PROJEK</text>
+    <text x="367" y="544.17" font-size="11.7" textLength="75" lengthAdjust="spacingAndGlyphs">&amp; PENENTUKURAN</text>
+    <text x="590" y="263" font-size="11.7" textLength="45" lengthAdjust="spacingAndGlyphs">MAKMAL</text>
+    <text x="590" y="277.17" font-size="11.7" textLength="77" lengthAdjust="spacingAndGlyphs">PERHUBUNGAN</text>
+    <text x="590" y="292.17" font-size="11.7" textLength="34" lengthAdjust="spacingAndGlyphs">ASAS 1</text>
+    <text x="592" y="322.17" font-size="11.7" textLength="45" lengthAdjust="spacingAndGlyphs">MAKMAL</text>
+    <text x="592" y="337.17" font-size="11.7" textLength="60" lengthAdjust="spacingAndGlyphs">ELEKTRONIK</text>
+    <text x="592" y="351.17" font-size="11.7" textLength="34" lengthAdjust="spacingAndGlyphs">ASAS 1</text>
+    <text x="592" y="374.17" font-size="11.7" textLength="45" lengthAdjust="spacingAndGlyphs">MAKMAL</text>
+    <text x="592" y="388.17" font-size="11.7" textLength="60" lengthAdjust="spacingAndGlyphs">ELEKTRONIK</text>
+    <text x="592" y="403.17" font-size="11.7" textLength="35" lengthAdjust="spacingAndGlyphs">ASAS 2</text>
+    <text x="602" y="454.23" font-size="11.7" textLength="45" lengthAdjust="spacingAndGlyphs">MAKMAL</text>
+    <text x="602" y="469.23" font-size="11.7" textLength="50" lengthAdjust="spacingAndGlyphs">AUTOMASI</text>
+    <text x="589" y="538.2" font-size="11.7" textLength="45" lengthAdjust="spacingAndGlyphs">MAKMAL</text>
+    <text x="589" y="551.2" font-size="11.7" textLength="83" lengthAdjust="spacingAndGlyphs">ASAS PEMATERIAN</text>
+    <text x="888" y="142.8" font-size="11.7" textLength="39" lengthAdjust="spacingAndGlyphs">MAKMAL</text>
+    <text x="888" y="157.8" font-size="11.7" textLength="47" lengthAdjust="spacingAndGlyphs">TEKNOLOGI</text>
+    <text x="888" y="172.8" font-size="11.7" textLength="47" lengthAdjust="spacingAndGlyphs">AUTOMASI</text>
+    <text x="888" y="187.8" font-size="11.7" textLength="48" lengthAdjust="spacingAndGlyphs">INDUSTRI 2</text>
+    <text x="888" y="242.7" font-size="11.7" textLength="39" lengthAdjust="spacingAndGlyphs">MAKMAL</text>
+    <text x="888" y="257.7" font-size="11.7" textLength="47" lengthAdjust="spacingAndGlyphs">TEKNOLOGI</text>
+    <text x="888" y="272.7" font-size="11.7" textLength="76" lengthAdjust="spacingAndGlyphs">TELEKOMUNIKASI</text>
+    <text x="888" y="346.68" font-size="11.7" textLength="40" lengthAdjust="spacingAndGlyphs">MAKMAL</text>
+    <text x="888" y="361.68" font-size="11.7" textLength="50" lengthAdjust="spacingAndGlyphs">TEKNOLOGI</text>
+    <text x="888" y="376.68" font-size="11.7" textLength="14" lengthAdjust="spacingAndGlyphs">IOT</text>
+
+    <text x="185" y="597.15" font-size="11" textLength="15" lengthAdjust="spacingAndGlyphs">P1</text>
+    <text x="576" y="597.15" font-size="11" textLength="15" lengthAdjust="spacingAndGlyphs">P2</text>
+    <text x="785" y="597.15" font-size="11" textLength="15" lengthAdjust="spacingAndGlyphs">P3</text>
+    <text x="1017" y="597.15" font-size="11" textLength="15" lengthAdjust="spacingAndGlyphs">P4</text>
+
+
+
+  </g>
+
+  <!-- Green (#00AA00) -->
+  <g id="labels-green" fill="#00AA00" font-weight="700">
+    <text x="1023" y="294.64" font-size="8.5" transform="translate(-9 -240)">
+      <tspan x="1023" dy="0">MAKMAL</tspan>
+      <tspan x="1023" dy="9">APLIKASI</tspan>
+      <tspan x="1023" dy="9">REKABENTUK</tspan>
+      <tspan x="1023" dy="9">MEKANIKAL</tspan>
+    </text>
+    <text x="1139" y="65.13" font-size="7.5" transform="translate(-133 58)">
+      <tspan x="1139" dy="0">MAKMAL</tspan>
+      <tspan x="1139" dy="8.5">KOLABORASI</tspan>
+      <tspan x="1139" dy="8.5">TERMAJU</tspan>
+      <tspan x="1139" dy="8.5">AKADEMIA-INDUSTRI</tspan>
+      <tspan x="1139" dy="8.5">(AiCL)</tspan>
+    </text>
+    <text x="1170" y="252.98" font-size="7.5" transform="translate(-162 -51)">
+      <tspan x="1170" dy="0">PUSAT</tspan>
+      <tspan x="1170" dy="8.5">KECEMERLANGAN</tspan>
+      <tspan x="1170" dy="8.5">&amp; PENYELIDIKAN</tspan>
+      <tspan x="1170" dy="8.5">TENAGA TERMAJU</tspan>
+      <tspan x="1170" dy="8.5">(CARe)</tspan>
+    </text>
+    <text x="1020" y="396.72" font-size="8.5" transform="translate(87.3 -107) scale(0.899666 1)">
+      <tspan x="1020" dy="0">MAKMAL</tspan>
+      <tspan x="1020" dy="9">KEJURUTERAAN</tspan>
+      <tspan x="1020" dy="9">PENYELENGGARAAN</tspan>
+    </text>
+    <text x="1114" y="253.72" font-size="8.5" transform="translate(-93 122)">
+      <tspan x="1114" dy="0">MAKMAL</tspan>
+      <tspan x="1114" dy="9">GETARAN &amp;</tspan>
+      <tspan x="1114" dy="9">AKUSTIK</tspan>
+    </text>
+    <text x="1114" y="277.72" font-size="8.5" transform="translate(-88 187)">
+      <tspan x="1114" dy="0">MAKMAL</tspan>
+      <tspan x="1114" dy="9">INOVASI</tspan>
+    </text>
+    <text x="1139" y="130.79" font-size="8" transform="translate(-22 341)">
+      <tspan x="1139" dy="0">MAKMAL</tspan>
+      <tspan x="1139" dy="8.5">PERINCIAN</tspan>
+      <tspan x="1139" dy="8.5">BAHAN TERMAJU</tspan>
+    </text>
+    <text x="1158.6" y="180.8" font-size="8" transform="translate(-42 221)">
+      <tspan x="1158.6" dy="0">MAKMAL</tspan>
+      <tspan x="1158.6" dy="8.5">PENYELENGGARAAN</tspan>
+      <tspan x="1158.6" dy="8.5">BERASAS</tspan>
+      <tspan x="1158.6" dy="8.5">KEADAAN</tspan>
+    </text>
+    <text x="1142" y="346.79" font-size="8" transform="translate(-28 2)">
+      <tspan x="1142" dy="0">MAKMAL</tspan>
+      <tspan x="1142" dy="8.5">PEMANTAUAN</tspan>
+      <tspan x="1142" dy="8.5">STRUKTUR BAHAN</tspan>
+    </text>
+    <text x="1141" y="407.83" font-size="9" transform="translate(-27 -149)">
+      <tspan x="1141" dy="0">STUDIO</tspan>
+      <tspan x="1141" dy="9.5">LABVIEW</tspan>
+    </text>
+    <text x="1119" y="460.79" font-size="7.5" transform="translate(282.88 -211) scale(0.795405 1)">
+      <tspan x="1119" dy="0">MAKMAL</tspan>
+      <tspan x="1119" dy="8.5">PENYELIDIKAN</tspan>
+      <tspan x="1119" dy="8.5">APLIKASI</tspan>
+      <tspan x="1119" dy="8.5">TENAGA SOLAR</tspan>
+    </text>
+    <text x="1180" y="460.79" font-size="7.5" transform="translate(-22 -279)">
+      <tspan x="1180" dy="0">STOR BAHAN</tspan>
+      <tspan x="1180" dy="8.5">GUNAAN &amp;</tspan>
+      <tspan x="1180" dy="8.5">PELUPUSAN</tspan>
+      <tspan x="1180" dy="8.5">(F2)</tspan>
+    </text>
+    <text x="1006" y="65.9" font-size="8.5" transform="translate(134 73)">
+      <tspan x="1006" dy="0">MAKMAL</tspan>
+      <tspan x="1006" dy="9">TRIBOLOGI</tspan>
+    </text>
+    <text x="1011" y="138.59" font-size="9" transform="translate(135 -72)">
+      <tspan x="1011" dy="0">MAKMAL</tspan>
+      <tspan x="1011" dy="9.5">KIMIA</tspan>
+    </text>
+  </g>
+
+  <!-- Black (#000000) -->
+  <g id="labels-black" fill="#000000" font-size="6" font-weight="700">
+    <text x="74" y="556.79" textLength="26" lengthAdjust="spacingAndGlyphs">TOILET 1</text>
+    <text x="136" y="572.79" textLength="17" lengthAdjust="spacingAndGlyphs">PANTRY</text>
+    <text x="417" y="47" textLength="10" lengthAdjust="spacingAndGlyphs">AHU</text>
+    <text x="417" y="57" textLength="14" lengthAdjust="spacingAndGlyphs">ROOM</text>
+    <text x="462" y="47.79" textLength="4" lengthAdjust="spacingAndGlyphs">LV</text>
+    <text x="462" y="57.79" textLength="13" lengthAdjust="spacingAndGlyphs">ROOM</text>
+    <text x="507" y="46.29" textLength="5" lengthAdjust="spacingAndGlyphs">HT</text>
+    <text x="507" y="56.29" textLength="13" lengthAdjust="spacingAndGlyphs">ROOM</text>
+    <text x="827" y="49.79" textLength="19" lengthAdjust="spacingAndGlyphs">AHU A1-3</text>
+    <text x="1058" y="560.79" textLength="16" lengthAdjust="spacingAndGlyphs">FEMALE</text>
+    <text x="1058" y="570.79" textLength="15" lengthAdjust="spacingAndGlyphs">SURAU</text>
+    <text x="1152" y="555" textLength="26" lengthAdjust="spacingAndGlyphs">TOILET 2</text>
+    <text x="1113" y="564" textLength="13" lengthAdjust="spacingAndGlyphs">MALE</text>
+    <text x="1113" y="574" textLength="16" lengthAdjust="spacingAndGlyphs">SURAU</text>
+    <text x="541" y="41.66" textLength="20" lengthAdjust="spacingAndGlyphs">SWITCH</text>
+    <text x="541" y="47.66" textLength="14" lengthAdjust="spacingAndGlyphs">ROOM</text>
+    <text x="219" y="547.77" textLength="12" lengthAdjust="spacingAndGlyphs">BILIK</text>
+    <text x="219" y="557.77" textLength="23" lengthAdjust="spacingAndGlyphs">SERVER</text>
+  </g>
+
+</g>
+  <g id="corridors" fill="rgb(255, 0, 0)" transform="translate(0 -8)">
+    <rect x="178" y="0" width="2" height="6"/>
+    <rect x="178" y="6" width="3" height="1"/>
+    <rect x="799" y="37.5" width="3" height="25.5"/>
+    <rect x="781.4" y="62" width="20.6" height="3"/>
+    <rect x="780" y="62" width="3" height="548.01"/>
+    <rect x="180" y="37.4" width="3" height="572.7"/>
+    <rect x="180.3" y="232" width="390.7" height="3"/>
+    <rect x="179.8" y="89" width="391.1" height="3"/>
+    <rect x="180.3" y="370" width="393.9" height="3"/>
+    <rect x="31" y="538" width="150" height="3"/>
+    <rect x="982" y="39" width="3" height="502"/>
+    <rect x="1096" y="37.5" width="3" height="502.3"/>
+    <rect x="571.611504" y="37.5" width="3" height="572.4"/>
+    <rect x="982.2" y="538.9" width="246.4" height="3"/>
+    <rect x="454" y="505.4" width="3" height="104.5"/>
+    <rect x="1034" y="539.9" width="3" height="43.1"/>
+    <rect x="1012.5" y="580" width="24.2" height="3"/>
+    <rect x="1012" y="579.9" width="3" height="30.2"/>
+  </g>
+
+  <metadata>
+    <c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo3NzUyNmY4Yy1lMTZhLTQyOTQtODlmMi02ZWIxN2RhZGU2NDkAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaGsvakbOcXNskIrUQiQb7r8AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDplODMwNTI1Yi00MDg2LTQyYTMtYjg1Mi0yZmNhOWUxMWYyODJscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNol0+76z2KM5fW7w3kH0YXIAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg4tSGYPammEYZIdn1eXA8ybgI0ccxBxvkMp72TvXI+QmkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaF0iI52B4cvD1NLHeGfgpmYAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRKAAAAAAAAAAAAAGRoYXNoWCBWgqYoJmag86nXsOSI0gVBzxKQi3REatC8OYS/MT0wZGRuYW1lbmp1bWJmIG1hbmlmZXN0amV4Y2x1c2lvbnOBomVzdGFydBoABvMDZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjc3NTI2ZjhjLWUxNmEtNDI5NC04OWYyLTZlYjE3ZGFkZTY0OS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmNhZTZlZThhLTI5ODgtNGVjZC1iNTVjLWU3N2VhYjQzOWUwOXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDi1IZg9qaYRhkh2fV5cDzJuAjRxzEHG+QynvZO9cj5CaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggbLFdRcaaZIgGLG1S1Gv5VHJY+wBpSQPKgwN8sdguM1KiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggV+UXkLQ8eyuB6IYZBLY2gDrCnBMIk4mDPOxq3DeAvNJ0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQELeBZJ0dxO/GzeqNZTkfTZOcR8nkRVC21V0y8gpJJGF3hxQ4UJ+3uYGmtNyYwlnAmZ+M/Q7UyBocNV+V4DQg6w=</c2pa:manifest>
+  </metadata>
+</svg>

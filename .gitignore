@@ -1,0 +1,11 @@
+__pycache__/
+venv/
+frontend/node_modules/
+frontend/dist/
+*.bak
+note/
+qr_test/
+doors_to_check.txt
+overlay_check*.png
+routing.py
+seed.sql

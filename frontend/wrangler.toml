@@ -1,0 +1,9 @@
+# Cloudflare Pages settings. We will fill in database_id together when we deploy.
+name = "campus-nav"
+compatibility_date = "2025-01-01"
+pages_build_output_dir = "dist"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "campus-nav"
+database_id = "PASTE-THE-ID-FROM-THE-CREATE-COMMAND"
