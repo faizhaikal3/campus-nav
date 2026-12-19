@@ -1,13 +1,3 @@
-"""Make the QR codes and printable posters for every start point.
-
-    python make_qr.py --base https://your-real-domain.com
-    python make_qr.py --base http://192.168.1.23:5173 --out qr_test      (test with your phone)
-
-Creates, inside the output folder:
-    posters.pdf      one A4 page per QR point: "YOU ARE HERE", the QR, and a mini floor plan
-    <code>.svg       the QR code alone (vector, for stickers or your own layout)
-    qr_list.csv      what to print where; fill in the last column when you install them
-"""
 import argparse
 import csv
 import os
