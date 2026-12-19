@@ -1,11 +1,3 @@
-"""Switch the QR points to the Pintu doors (Factory 1: 4 doors, Factory 2: 4, Factory 3: 5).
-
-    py apply_pintu.py        (run once)
-    py build_data.py         (then rebuild the website data)
-
-It edits seed_floor.py, seed_floor2.py and seed_floor3.py in place, and only the QR parts, so any other
-change you made in those files is kept. A copy of each file is saved first as <name>.bak
-"""
 import os
 import re
 import shutil
